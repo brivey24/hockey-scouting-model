@@ -1,0 +1,1425 @@
+{
+"junior": {
+"ohl": {
+"OTT": "Ottawa 67's",
+"NB": "North Bay Battalion",
+"BAR": "Barrie Colts",
+"PBO": "Peterborough Petes",
+"SBY": "Sudbury Wolves",
+"HAM": "Hamilton Bulldogs",
+"MISS": "Mississauga Steelheads",
+"OSH": "Oshawa Generals",
+"KGN": "Kingston Frontenacs",
+"NIAG": "Niagara IceDogs",
+"WSR": "Windsor Spitfires",
+"LDN": "London Knights",
+"SAR": "Sarnia Sting",
+"SAG": "Saginaw Spirit",
+"FLNT": "Flint Firebirds",
+"GUE": "Guelph Storm",
+"OS": "Owen Sound Attack",
+"KIT": "Kitchener Rangers",
+"SOO": "Soo Greyhounds",
+"ER": "Erie Otters",
+"BFD": "Brantford Bulldogs",
+"BRAM": "Brampton Steelheads"
+},
+"whl": {
+"WPG": "Winnipeg ICE",
+"RD": "Red Deer Rebels",
+"SAS": "Saskatoon Blades",
+"MJ": "Moose Jaw Warriors",
+"LET": "Lethbridge Hurricanes",
+"REG": "Regina Pats",
+"CGY": "Calgary Hitmen",
+"MH": "Medicine Hat Tigers",
+"SC": "Swift Current Broncos",
+"BDN": "Brandon Wheat Kings",
+"PA": "Prince Albert Raiders",
+"EDM": "Edmonton Oil Kings",
+"SEA": "Seattle Thunderbirds",
+"KAM": "Kamloops Blazers",
+"POR": "Portland Winterhawks",
+"PG": "Prince George Cougars",
+"TC": "Tri-City Americans",
+"EVT": "Everett Silvertips",
+"VAN": "Vancouver Giants",
+"KEL": "Kelowna Rockets",
+"VIC": "Victoria Royals",
+"SPO": "Spokane Chiefs",
+"WEN": "Wenatchee Wild",
+"PEN": "Penticton Vees"
+},
+"lhjmq": {
+"She": "Sherbrooke, Phœnix",
+"Gat": "Gatineau, Olympiques",
+"Vic": "Victoriaville, Tigres",
+"Rou": "Rouyn-Noranda, Huskies",
+"Sha": "Shawinigan, Cataractes",
+"Dru": "Drummondville, Voltigeurs",
+"BLB": "Blainville-Boisbriand, Armada",
+"VdO": "Val-d'Or, Foreurs",
+"Que": "Québec, Remparts",
+"Hal": "Halifax, Mooseheads",
+"Mon": "Moncton, Wildcats",
+"Chi": "Chicoutimi, Saguenéens",
+"Rim": "Rimouski, Océanic",
+"BaC": "Baie-Comeau, Drakkar",
+"Cap": "Cape Breton, Eagles",
+"Cha": "Charlottetown, Islanders",
+"SNB": "Saint John, Sea Dogs",
+"Bat": "Acadie-Bathurst, Titan",
+"NFL": "Newfoundland, Regiment"
+},
+"ushl": {
+"FGO": "Fargo Force",
+"CHI": "Chicago Steel",
+"WAT": "Waterloo Black Hawks",
+"YNG": "Youngstown Phantoms",
+"LIN": "Lincoln Stars",
+"NTDP": "USA Hockey NTDP",
+"TC": "Tri-City Storm",
+"GB": "Green Bay Gamblers",
+"DBQ": "Dubuque Fighting Saints",
+"CR": "Cedar Rapids RoughRiders",
+"SC": "Sioux City Musketeers",
+"DM": "Des Moines Buccaneers",
+"MUS": "Muskegon Lumberjacks",
+"SF": "Sioux Falls Stampede",
+"OMA": "Omaha Lancers",
+"MAD": "Madison Capitols",
+"MKG": "Muskegon Lumberjacks",
+"DSM": "Des Moines Buccaneers"
+},
+"bchl": {
+"PEN": "Penticton Vees",
+"CRA": "Cranbrook Bucks",
+"WK": "West Kelowna Warriors",
+"SA": "Salmon Arm Silverbacks",
+"PG": "Prince George Spruce Kings",
+"VER": "Vernon Vipers",
+"WEN": "Wenatchee Wild",
+"TRA": "Trail Smoke Eaters",
+"MER": "Merritt Centennials",
+"NAN": "Nanaimo Clippers",
+"SUR": "Surrey Eagles",
+"AV": "Alberni Valley Bulldogs",
+"COQ": "Coquitlam Express",
+"CHW": "Chilliwack Chiefs",
+"VIC": "Victoria Grizzlies",
+"PR": "Powell River Kings",
+"LAN": "Langley Rivermen",
+"CV": "Cowichan Valley Capitals",
+"BRK": "Brooks Bandits",
+"SPC": "Sherwood Park Crusaders",
+"OKO": "Okotoks Oilers",
+"SGS": "Spruce Grove Saints",
+"BFB": "Blackfalds Bulldogs"
+},
+"ajhl": {
+"WCW": "Whitecourt Wolverines",
+"CAN": "Canmore Eagles",
+"GPS": "Grande Prairie Storm",
+"LYD": "Lloydminster Bobcats",
+"FTM": "Fort McMurray Oil Barons",
+"DRU": "Drumheller Dragons",
+"CAM": "Camrose Kodiaks",
+"BON": "Bonnyville Pontiacs",
+"CGY": "Calgary Canucks",
+"DVX": "Devon Xtreme",
+"OLD": "Olds Grizzlys",
+"DVT": "Drayton Valley Thunder",
+"BRK": "Brooks Bandits",
+"SGS": "Spruce Grove Saints",
+"BFB": "Blackfalds Bulldogs",
+"SPC": "Sherwood Park Crusaders",
+"OKO": "Okotoks Oilers"
+},
+"cchl": {
+"ROC": "Rockland Nationals",
+"SF": "Smiths Falls Bears",
+"OJS": "Ottawa Junior Senators",
+"KEM": "Kemptville 73's",
+"NAV": "Navan Grads",
+"REN": "Renfrew Wolves",
+"BRO": "Brockville Braves",
+"CP": "Carleton Place Canadians",
+"COR": "Cornwall Colts",
+"HAW": "Hawkesbury Hawks",
+"NEP": "Nepean Raiders",
+"PLK": "Pembroke Lumber Kings",
+"ROB": "Team Robinson",
+"YZR": "Team Yzerman"
+},
+"mjhl": {
+"NIV": "Niverville Nighthawks",
+"STN": "Steinbach Pistons",
+"VIR": "Virden Oil Capitals",
+"POR": "Portage Terriers",
+"WNK": "Winkler Flyers",
+"DAU": "Dauphin Kings",
+"WAY": "Waywayseecappo Wolverines",
+"NEE": "Neepawa Titans",
+"SVS": "Swan Valley Stampeders",
+"SEL": "Selkirk Steelers",
+"WPB": "Winnipeg Blues",
+"WPM": "Winnipeg Monarchs",
+"NMB": "Northern Manitoba Blizzard",
+"FFB": "Flin Flon Bombers",
+"YOR": "Yorkton Terriers (SJHL)",
+"MEL": "Melville Millionaires",
+"EST": "Estevan Bruins",
+"FRA": "Fort Frances Lakers (SIJHL)",
+"MIN": "Minot Minotauros (NAHL)",
+"WPF": "Winnipeg Freeze",
+"ESTE": "Estevan Bruins",
+"MELV": "Melville Millionaires",
+"YT": "Yorkton Terriers",
+"FLIN": "Flin Flon Bombers",
+"OCN": "OCN Blizzard",
+"KAM": "Kam River Fighting Walleye"
+},
+"ojhl": {
+"PAT": "Toronto Patriots",
+"TRN": "Trenton Golden Hawks",
+"COL": "Collingwood",
+"LEA": "Leamington Flyers",
+"STO": "Stouffville",
+"MIL": "Milton",
+"PIC": "Pickering",
+"NMH": "Newmarket Hurricanes",
+"HAL": "Haliburton County",
+"BUR": "Burlington",
+"BUF": "Buffalo Jr. Sabres",
+"WEL": "Wellington",
+"KNG": "King Rebellion",
+"MIS": "Mississauga",
+"STM": "St. Michaels Buzzers",
+"LIN": "Lindsay",
+"MAR": "Markham",
+"CAL": "Caledon",
+"AUR": "Aurora",
+"OAK": "Oakville",
+"NFC": "Niagara Falls Canucks",
+"COB": "Cobourg",
+"NYR": "North York Rangers",
+"GEO": "Georgetown",
+"JRC": "Toronto Jr. Canadiens",
+"BRA": "Brantford",
+"TOR": "Toronto Junior Canadiens",
+"TRE": "Trenton",
+"ST": "St Michaels",
+"NOR": "North York"
+},
+"sjhl": {
+"FF": "Flin Flon Bombers",
+"YOR": "Yorkton Terriers",
+"BAT": "Battlefords North Stars",
+"NIP": "Nipawin Hawks",
+"WEY": "Weyburn Red Wings",
+"MLF": "Melfort Mustangs",
+"MLV": "Melville Millionaires",
+"EST": "Estevan Bruins",
+"HUM": "Humboldt Broncos",
+"KIN": "Kindersley Klippers",
+"WAR": "Warman Wolverines",
+"LAR": "La Ronge Ice Wolves",
+"ND": "Notre Dame Hounds"
+},
+"nahl": {
+"ABD": "Aberdeen Wings",
+"AMA": "Amarillo Wranglers",
+"ANC": "Anchorage Wolverines",
+"AUS": "Austin Bruins",
+"BIS": "Bismarck Bobcats",
+"COR": "Corpus Christi IceRays",
+"DAN": "Danbury Hat Tricks",
+"ELP": "El Paso Rhinos",
+"ELM": "Elmira Aviators",
+"FAI": "Fairbanks Ice Dogs",
+"HOU": "Houston Bulls",
+"JAN": "Janesville Jets",
+"JTN": "Johnstown Tomahawks",
+"KNR": "Kenai River Brown Bears",
+"LON": "Lone Star Brahmas",
+"MYD": "Maryland Black Bears",
+"MNM": "Minnesota Mallards",
+"MNW": "Minnesota Wilderness",
+"MIN": "Minot Minotauros",
+"NHM": "New Hampshire Mountain Kings",
+"NJY": "New Jersey Titans",
+"NMX": "New Mexico Ice Wolves",
+"NTE": "Northeast Generals",
+"ODA": "Odessa Jackalopes",
+"OKL": "Oklahoma Warriors",
+"PHI": "Philadelphia Rebels",
+"SHR": "Shreveport Mudbugs",
+"SPR": "Springfield Jr. Blues",
+"STC": "St. Cloud Norsemen",
+"WAT": "Watertown Shamrocks",
+"WIS": "Wisconsin Windigo",
+"GJN": "Grand Junction River Hawks",
+"OGD": "Ogden Mustangs",
+"BIL": "Billings Cattle Punchers",
+"IF": "Idaho Falls Spud Kings",
+"PUE": "Pueblo Peppers"
+}
+},
+"rinks": [
+[
+"ohl",
+"Kingston Frontenacs",
+"Slush Puppie Place",
+"Kingston, ON",
+44.23,
+-76.48
+],
+[
+"ohl",
+"Oshawa Generals",
+"Tribute Communities Centre",
+"Oshawa, ON",
+43.9,
+-78.85
+],
+[
+"ohl",
+"Brantford Bulldogs",
+"TD Civic Centre",
+"Brantford, ON",
+43.13,
+-80.27
+],
+[
+"ohl",
+"Brampton Steelheads",
+"CAA Centre",
+"Brampton, ON",
+43.68,
+-79.77
+],
+[
+"ohl",
+"Barrie Colts",
+"Sadlon Arena",
+"Barrie, ON",
+44.4,
+-79.67
+],
+[
+"ohl",
+"Owen Sound Attack",
+"Harry Lumley Bayshore Community Centre",
+"Owen Sound, ON",
+44.57,
+-80.94
+],
+[
+"ohl",
+"Saginaw Spirit",
+"Dow Event Center",
+"Saginaw, MI",
+43.42,
+-83.95
+],
+[
+"ohl",
+"Flint Firebirds",
+"Dort Financial Center",
+"Flint, MI",
+43.01,
+-83.69
+],
+[
+"ohl",
+"Erie Otters",
+"Erie Insurance Arena",
+"Erie, PA",
+42.13,
+-80.09
+],
+[
+"ohl",
+"Guelph Storm",
+"Sleeman Centre",
+"Guelph, ON",
+43.55,
+-80.26
+],
+[
+"ohl",
+"Kitchener Rangers",
+"Kitchener Memorial Auditorium",
+"Kitchener, ON",
+43.43,
+-80.51
+],
+[
+"ohl",
+"London Knights",
+"Canada Life Place",
+"London, ON",
+42.98,
+-81.23
+],
+[
+"ohl",
+"Sarnia Sting",
+"Progressive Auto Sales Arena",
+"Sarnia, ON",
+42.98,
+-82.4
+],
+[
+"ohl",
+"Ottawa 67's",
+"TD Place",
+"Ottawa, ON",
+45.41,
+-75.7
+],
+[
+"ohl",
+"Sudbury Wolves",
+"Sudbury Community Arena",
+"Sudbury, ON",
+46.49,
+-81.0
+],
+[
+"ohl",
+"Windsor Spitfires",
+"WFCU Centre",
+"Windsor, ON",
+42.3,
+-83.02
+],
+[
+"ohl",
+"Soo Greyhounds",
+"GFL Memorial Gardens",
+"Sault Ste. Marie, ON",
+46.52,
+-84.33
+],
+[
+"ohl",
+"North Bay Battalion",
+"Boart Longyear Memorial Gardens",
+"North Bay, ON",
+46.32,
+-79.47
+],
+[
+"ohl",
+"Peterborough Petes",
+"Peterborough Memorial Centre",
+"Peterborough, ON",
+44.3,
+-78.32
+],
+[
+"ohl",
+"Niagara IceDogs",
+"Meridian Centre",
+"St. Catharines, ON",
+43.17,
+-79.24
+],
+[
+"ohl",
+"Blainville-Boisbriand Armada",
+"Centre d'Excellence Sports Rousseau",
+"Blainville-Boisbriand, QC",
+45.62,
+-73.84
+],
+[
+"ohl",
+"Val-d'Or Foreurs",
+"Centre Agnico Eagle",
+"Val-d'Or, QC",
+48.1,
+-77.8
+],
+[
+"ohl",
+"Rouyn-Noranda Huskies",
+"Glencore Arena",
+"Rouyn-Noranda, QC",
+48.24,
+-79.02
+],
+[
+"whl",
+"Lethbridge Hurricanes",
+"VisitLethbridge.com Arena",
+"Lethbridge, AB",
+49.7,
+-112.82
+],
+[
+"whl",
+"Calgary Hitmen",
+"Scotiabank Saddledome",
+"Calgary, AB",
+51.05,
+-114.09
+],
+[
+"whl",
+"Regina Pats",
+"Brandt Centre",
+"Regina, SK",
+50.45,
+-104.62
+],
+[
+"whl",
+"Brandon Wheat Kings",
+"Assiniboine Credit Union Place",
+"Brandon, MB",
+49.85,
+-99.95
+],
+[
+"whl",
+"Prince Albert Raiders",
+"Art Hauser Centre",
+"Prince Albert, SK",
+53.2,
+-105.77
+],
+[
+"whl",
+"Saskatoon Blades",
+"SaskTel Centre",
+"Saskatoon, SK",
+52.13,
+-106.67
+],
+[
+"whl",
+"Moose Jaw Warriors",
+"Temple Gardens Centre",
+"Moose Jaw, SK",
+50.4,
+-105.53
+],
+[
+"whl",
+"Swift Current Broncos",
+"InnovationPlex",
+"Swift Current, SK",
+50.28,
+-107.8
+],
+[
+"whl",
+"Red Deer Rebels",
+"Marchant Crane Centrium",
+"Red Deer, AB",
+52.27,
+-113.8
+],
+[
+"whl",
+"Medicine Hat Tigers",
+"Co-op Place",
+"Medicine Hat, AB",
+50.04,
+-110.68
+],
+[
+"whl",
+"Kamloops Blazers",
+"Sandman Centre",
+"Kamloops, BC",
+50.67,
+-120.32
+],
+[
+"whl",
+"Vancouver Giants",
+"Langley Events Centre",
+"Langley, BC",
+49.1,
+-122.66
+],
+[
+"whl",
+"Tri-City Americans",
+"Toyota Center",
+"Kennewick, WA",
+46.21,
+-119.14
+],
+[
+"whl",
+"Portland Winterhawks",
+"Veterans Memorial Coliseum",
+"Portland, OR",
+45.52,
+-122.68
+],
+[
+"whl",
+"Penticton Vees",
+"South Okanagan Events Centre",
+"Penticton, BC",
+49.48,
+-119.59
+],
+[
+"whl",
+"Kelowna Rockets",
+"Prospera Place",
+"Kelowna, BC",
+49.88,
+-119.49
+],
+[
+"whl",
+"Prince George Cougars",
+"CN Centre",
+"Prince George, BC",
+53.92,
+-122.75
+],
+[
+"whl",
+"Victoria Royals",
+"Save-On-Foods Memorial Centre",
+"Victoria, BC",
+48.44,
+-123.35
+],
+[
+"whl",
+"Spokane Chiefs",
+"Numerica Veterans Arena",
+"Spokane, WA",
+47.66,
+-117.43
+],
+[
+"whl",
+"Seattle Thunderbirds",
+"accesso ShoWare Center",
+"Kent, WA",
+47.38,
+-122.23
+],
+[
+"whl",
+"Edmonton Oil Kings",
+"Rogers Place",
+"Edmonton, AB",
+53.55,
+-113.47
+],
+[
+"whl",
+"Everett Silvertips",
+"Angel of the Winds Arena",
+"Everett, WA",
+47.98,
+-122.2
+],
+[
+"whl",
+"Wenatchee Wild",
+"Town Toyota Center",
+"Wenatchee, WA",
+47.42,
+-120.31
+],
+[
+"lhjmq",
+"Newfoundland Regiment",
+"Mary Brown's Centre",
+"St. John's, NL",
+47.56,
+-52.71
+],
+[
+"lhjmq",
+"Moncton Wildcats",
+"Avenir Centre",
+"Moncton, NB",
+46.09,
+-64.8
+],
+[
+"lhjmq",
+"Saint John Sea Dogs",
+"TD Station",
+"Saint John, NB",
+45.27,
+-66.06
+],
+[
+"lhjmq",
+"Cape Breton Eagles",
+"Centre 200",
+"Sydney, NS",
+46.14,
+-60.18
+],
+[
+"lhjmq",
+"Halifax Mooseheads",
+"Scotiabank Centre",
+"Halifax, NS",
+44.64,
+-63.58
+],
+[
+"lhjmq",
+"Charlottetown Islanders",
+"Eastlink Centre",
+"Charlottetown, PE",
+46.23,
+-63.13
+],
+[
+"lhjmq",
+"Chicoutimi Saguenéens",
+"Centre Georges-Vézina",
+"Chicoutimi, QC",
+48.42,
+-71.06
+],
+[
+"lhjmq",
+"Rimouski Océanic",
+"Colisée Financière Sun Life",
+"Rimouski, QC",
+48.45,
+-68.52
+],
+[
+"lhjmq",
+"Rouyn-Noranda Huskies",
+"Aréna Glencore",
+"Rouyn-Noranda, QC",
+48.24,
+-79.02
+],
+[
+"lhjmq",
+"Gatineau Olympiques",
+"Centre Slush Puppie",
+"Gatineau, QC",
+45.48,
+-75.7
+],
+[
+"lhjmq",
+"Québec Remparts",
+"Centre Vidéotron",
+"Québec, QC",
+46.81,
+-71.21
+],
+[
+"lhjmq",
+"Shawinigan Cataractes",
+"Centre Gervais Auto",
+"Shawinigan, QC",
+46.57,
+-72.75
+],
+[
+"lhjmq",
+"Baie-Comeau Drakkar",
+"Centre sportif Alcoa",
+"Baie-Comeau, QC",
+49.22,
+-68.15
+],
+[
+"lhjmq",
+"Drummondville Voltigeurs",
+"Centre Marcel Dionne",
+"Drummondville, QC",
+45.88,
+-72.48
+],
+[
+"lhjmq",
+"Val-d'Or Foreurs",
+"Centre Agnico Eagle",
+"Val-d'Or, QC",
+48.1,
+-77.8
+],
+[
+"lhjmq",
+"Blainville-Boisbriand Armada",
+"Centre Excellence Sports Rousseau",
+"Boisbriand, QC",
+45.62,
+-73.83
+],
+[
+"lhjmq",
+"Victoriaville Tigres",
+"Colisée Desjardins",
+"Victoriaville, QC",
+46.05,
+-71.97
+],
+[
+"lhjmq",
+"Sherbrooke Phœnix",
+"Palais des Sports Léopold-Drolet",
+"Sherbrooke, QC",
+45.4,
+-71.9
+],
+[
+"ushl",
+"Youngstown Phantoms",
+"Covelli Centre",
+"Youngstown, OH",
+41.1,
+-80.65
+],
+[
+"ushl",
+"Muskegon Lumberjacks",
+"Trinity Health Arena",
+"Muskegon, MI",
+43.23,
+-86.25
+],
+[
+"ushl",
+"Tri-City Storm",
+"Vee Arena",
+"Kearney, NE",
+40.7,
+-99.08
+],
+[
+"ushl",
+"Omaha Lancers",
+"Liberty First Credit Union Arena",
+"Omaha, NE",
+41.26,
+-95.94
+],
+[
+"ushl",
+"Fargo Force",
+"Scheels Arena",
+"Fargo, ND",
+46.88,
+-96.79
+],
+[
+"ushl",
+"Sioux Falls Stampede",
+"Denny Sanford PREMIER Center",
+"Sioux Falls, SD",
+43.54,
+-96.73
+],
+[
+"ushl",
+"Des Moines Buccaneers",
+"MidAmerican Energy Company RecPlex",
+"West Des Moines, IA",
+41.58,
+-93.71
+],
+[
+"ushl",
+"Waterloo Black Hawks",
+"Young Arena",
+"Waterloo, IA",
+42.49,
+-92.34
+],
+[
+"ushl",
+"Cedar Rapids RoughRiders",
+"ImOn Ice Arena (Cedar Rapids)",
+"Cedar Rapids, IA",
+42.01,
+-91.64
+],
+[
+"ushl",
+"Chicago Steel",
+"USG Arena",
+"Chicago, IL",
+41.85,
+-87.65
+],
+[
+"ushl",
+"Green Bay Gamblers",
+"Resch Center",
+"Green Bay, WI",
+44.52,
+-88.02
+],
+[
+"ushl",
+"Dubuque Fighting Saints",
+"ImOn Arena (Dubuque)",
+"Dubuque, IA",
+42.5,
+-90.66
+],
+[
+"ushl",
+"Madison Capitols",
+"Wings Arena at DeForest Yards",
+"DeForest, WI",
+43.25,
+-89.34
+],
+[
+"ushl",
+"Lincoln Stars",
+"Ice Box",
+"Lincoln, NE",
+40.8,
+-96.67
+],
+[
+"ushl",
+"Sioux City Musketeers",
+"Tyson Events Center",
+"Sioux City, IA",
+42.5,
+-96.4
+],
+[
+"ushl",
+"USA Hockey NTDP",
+"USA Hockey Arena",
+"Plymouth, MI",
+42.37,
+-83.47
+],
+[
+"bchl",
+"Sherwood Park Crusaders",
+"Sherwood Park Arena",
+"Sherwood Park, AB",
+53.52,
+-113.32
+],
+[
+"bchl",
+"Blackfalds Bulldogs",
+"Eagle Builders Centre",
+"Blackfalds, AB",
+52.38,
+-113.79
+],
+[
+"bchl",
+"West Kelowna Warriors",
+"Royal LePage Place",
+"West Kelowna, BC",
+49.86,
+-119.58
+],
+[
+"bchl",
+"Vernon Vipers",
+"Kal Tire Place",
+"Vernon, BC",
+50.27,
+-119.27
+],
+[
+"bchl",
+"Brooks Bandits",
+"Centennial Regional Arena",
+"Brooks, AB",
+50.58,
+-111.89
+],
+[
+"bchl",
+"Salmon Arm Silverbacks",
+"Rogers Rink",
+"Salmon Arm, BC",
+50.7,
+-119.27
+],
+[
+"bchl",
+"Trail Smoke Eaters",
+"Cominco Arena",
+"Trail, BC",
+49.1,
+-117.7
+],
+[
+"bchl",
+"Spruce Grove Saints",
+"Thompson Family Arena",
+"Spruce Grove, AB",
+53.53,
+-113.92
+],
+[
+"bchl",
+"Cranbrook Bucks",
+"Western Financial Place",
+"Cranbrook, BC",
+49.5,
+-115.77
+],
+[
+"bchl",
+"Nanaimo Clippers",
+"Frank Crane Arena",
+"Nanaimo, BC",
+49.17,
+-123.94
+],
+[
+"bchl",
+"Chilliwack Chiefs",
+"Chilliwack Coliseum",
+"Chilliwack, BC",
+49.17,
+-121.95
+],
+[
+"bchl",
+"Coquitlam Express",
+"Poirier Sports and Leisure Centre",
+"Coquitlam, BC",
+49.28,
+-122.78
+],
+[
+"bchl",
+"Prince George Spruce Kings",
+"Kopar Memorial Arena",
+"Prince George, BC",
+53.92,
+-122.75
+],
+[
+"bchl",
+"Cowichan Valley Capitals",
+"Cowichan Community Centre",
+"Duncan, BC",
+48.78,
+-123.7
+],
+[
+"bchl",
+"Alberni Valley Bulldogs",
+"Alberni Valley Multiplex",
+"Port Alberni, BC",
+49.24,
+-124.8
+],
+[
+"bchl",
+"Okotoks Oilers",
+"Viking Rentals Centre",
+"Okotoks, AB",
+50.73,
+-113.98
+],
+[
+"bchl",
+"Victoria Grizzlies",
+"The Q Centre",
+"Victoria, BC",
+48.44,
+-123.35
+],
+[
+"bchl",
+"Surrey Eagles",
+"South Surrey Arena",
+"Surrey, BC",
+49.11,
+-122.83
+],
+[
+"bchl",
+"Langley Rivermen",
+"George Preston Arena",
+"Langley, BC",
+49.1,
+-122.66
+],
+[
+"bchl",
+"Powell River Kings",
+"Hap Parker Arena",
+"Powell River, BC",
+49.83,
+-124.52
+],
+[
+"nahl",
+"Janesville Jets",
+"Mercyhealth Arena",
+"Janesville, WI",
+42.68,
+-89.02
+],
+[
+"nahl",
+"Wisconsin Windigo",
+"The Ponds of Brookfield",
+"Brookfield, WI",
+43.06,
+-88.11
+],
+[
+"nahl",
+"Northeast Generals",
+"Canton Ice House",
+"Canton, MA",
+42.16,
+-71.14
+],
+[
+"nahl",
+"Johnstown Tomahawks",
+"1st Summit Arena",
+"Johnstown, PA",
+40.33,
+-78.92
+],
+[
+"nahl",
+"Houston Bulls",
+"Deep South Arena",
+"Houston, TX",
+29.76,
+-95.36
+],
+[
+"nahl",
+"Corpus Christi IceRays",
+"Hilliard Center",
+"Corpus Christi, TX",
+27.8,
+-97.4
+],
+[
+"nahl",
+"St. Cloud Norsemen",
+"Municipal Athletic Complex",
+"St. Cloud, MN",
+45.56,
+-94.16
+],
+[
+"nahl",
+"Austin Bruins",
+"Riverside Arena",
+"Austin, MN",
+43.67,
+-92.97
+],
+[
+"nahl",
+"Minot Minotauros",
+"The Pepsi Rink at Maysa Arena",
+"Minot, ND",
+48.23,
+-101.3
+],
+[
+"nahl",
+"Bismarck Bobcats",
+"VFW Sports Center",
+"Bismarck, ND",
+46.81,
+-100.78
+],
+[
+"nahl",
+"Aberdeen Wings",
+"Odde Ice Center",
+"Aberdeen, SD",
+45.46,
+-98.49
+],
+[
+"nahl",
+"Watertown Shamrocks",
+"Prairie Lakes Ice Arena",
+"Watertown, SD",
+44.9,
+-97.12
+],
+[
+"nahl",
+"Amarillo Wranglers",
+"Budweiser Bull Pen",
+"Amarillo, TX",
+35.22,
+-101.83
+],
+[
+"nahl",
+"New Mexico Ice Wolves",
+"Outpost Ice Arena",
+"Albuquerque, NM",
+35.08,
+-106.65
+],
+[
+"nahl",
+"Idaho Falls Spud Kings",
+"Mountain America Center",
+"Idaho Falls, ID",
+43.47,
+-112.03
+],
+[
+"nahl",
+"Billings Cattle Punchers",
+"Signal Peak Energy Arena",
+"Billings, MT",
+45.78,
+-108.5
+],
+[
+"nahl",
+"Ogden Mustangs",
+"Weber County Sports Complex",
+"Ogden, UT",
+41.22,
+-111.97
+],
+[
+"nahl",
+"Pueblo Peppers",
+"Pueblo Ice Arena",
+"Pueblo, CO",
+38.25,
+-104.61
+],
+[
+"nahl",
+"Fairbanks Ice Dogs",
+"Big Dipper Ice Arena",
+"Fairbanks, AK",
+64.84,
+-147.72
+],
+[
+"nahl",
+"Minnesota Mallards",
+"Forest Lake Sports Center",
+"Forest Lake, MN",
+45.28,
+-92.99
+],
+[
+"nahl",
+"Anchorage Wolverines",
+"Sullivan Arena",
+"Anchorage, AK",
+61.22,
+-149.9
+],
+[
+"nahl",
+"Springfield Jr. Blues",
+"Nelson Center",
+"Springfield, IL",
+39.8,
+-89.64
+],
+[
+"nahl",
+"Odessa Jackalopes",
+"Ector County Coliseum",
+"Odessa, TX",
+31.85,
+-102.37
+],
+[
+"nahl",
+"Oklahoma Warriors",
+"Blazers Ice Center",
+"Oklahoma City, OK",
+35.47,
+-97.52
+],
+[
+"nahl",
+"Kenai River Brown Bears",
+"Soldotna Regional Sports Complex",
+"Kenai, AK",
+60.55,
+-151.26
+],
+[
+"nahl",
+"Minnesota Wilderness",
+"Northwoods Credit Union Arena",
+"Cloquet, MN",
+46.72,
+-92.46
+],
+[
+"nahl",
+"El Paso Rhinos",
+"El Paso County Event Center",
+"El Paso, TX",
+31.76,
+-106.49
+],
+[
+"nahl",
+"Lone Star Brahmas",
+"NYTEX Sports Centre",
+"North Richland Hills, TX",
+32.83,
+-97.23
+],
+[
+"nahl",
+"New Jersey Titans",
+"Middletown Sports Complex",
+"Middletown, NJ",
+40.39,
+-74.12
+],
+[
+"nahl",
+"Philadelphia Rebels",
+"Hollydell Ice Arena",
+"Sewell, NJ",
+39.77,
+-75.14
+],
+[
+"nahl",
+"Elmira Aviators",
+"Lecom Event Center",
+"Elmira, NY",
+42.09,
+-76.81
+],
+[
+"nahl",
+"New Hampshire Mountain Kings",
+"Delta Dental Arena",
+"Exeter, NH",
+42.98,
+-70.95
+],
+[
+"nahl",
+"Danbury Hat Tricks",
+"Danbury Ice Arena",
+"Danbury, CT",
+41.39,
+-73.45
+],
+[
+"nahl",
+"Maryland Black Bears",
+"Piney Orchard Ice Arena",
+"Odenton, MD",
+39.08,
+-76.7
+],
+[
+"nahl",
+"Shreveport Mudbugs",
+"George's Pond",
+"Shreveport, LA",
+32.53,
+-93.75
+],
+[
+"nahl",
+"Grand Junction River Hawks",
+"River City Sportplex",
+"Grand Junction, CO",
+39.06,
+-108.55
+]
+],
+"schools": {
+"6": "Army",
+"1": "Air Force",
+"8": "Bentley",
+"13": "Canisius",
+"23": "Holy Cross",
+"39": "Niagara",
+"49": "RIT",
+"50": "Robert Morris",
+"51": "Sacred Heart",
+"31": "Michigan",
+"32": "Michigan State",
+"34": "Minnesota",
+"43": "Notre Dame",
+"44": "Ohio State",
+"60": "Penn State",
+"58": "Wisconsin",
+"64": "Augustana",
+"7": "Bemidji State",
+"11": "Bowling Green",
+"21": "Ferris State",
+"24": "Lake Superior State",
+"33": "Michigan Tech",
+"35": "Minnesota State",
+"42": "Northern Michigan",
+"12": "Brown",
+"14": "Clarkson",
+"15": "Colgate",
+"18": "Cornell",
+"19": "Dartmouth",
+"22": "Harvard",
+"45": "Princeton",
+"47": "Quinnipiac",
+"48": "RPI",
+"53": "St. Lawrence",
+"54": "Union",
+"59": "Yale",
+"9": "Boston College",
+"10": "Boston University",
+"17": "UConn",
+"25": "Maine",
+"26": "UMass Lowell",
+"27": "UMass",
+"29": "Merrimack",
+"38": "New Hampshire",
+"41": "Northeastern",
+"46": "Providence",
+"55": "Vermont",
+"61": "Arizona State",
+"16": "Colorado College",
+"20": "Denver",
+"30": "Miami",
+"36": "Minnesota Duluth",
+"37": "Omaha",
+"40": "North Dakota",
+"52": "St. Cloud State",
+"63": "St. Thomas",
+"57": "Western Michigan",
+"4": "Alaska",
+"3": "Alaska Anchorage",
+"433": "Lindenwood",
+"62": "Long Island",
+"422": "Stonehill",
+"5": "American Intl",
+"2": "Alabama Huntsville",
+"28": "Mercyhurst"
+}
+}
