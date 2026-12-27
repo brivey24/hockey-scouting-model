@@ -230,5 +230,23 @@ A=A.merge(T[['lg','yr','team','tname','tgp','gd','gfg']],on=['lg','yr','team'],h
 print('no team match',A[A.gd.isna()].groupby(['lg','yr']).size().to_dict())
 print('nationality by league-year');print(A[A.kind=='s'].pivot_table(index='lg',columns='yr',values='pid',aggfunc=lambda s:0 if 0 else len(s)).fillna(0).astype(int));print(A[(A.nat=='US')].pivot_table(index='lg',columns='yr',values='pid',aggfunc='count').fillna(0).astype(int));print(A[A.nat=='?'].pivot_table(index='lg',columns='yr',values='pid',aggfunc='count'))
 print('unmapped NAHL codes',[t for t in n.team.unique() if t not in NN]); print('missing dob',A.dob.isna().groupby(A.lg).mean().round(3).to_dict(),'ht',A.ht.isna().groupby(A.lg).mean().round(3).to_dict())
+# ---- permanent player numbers. Coaches' saved updates point at these, so a player keeps his number in every weekly build
+import os as _o
+_reg={}
+if _o.path.exists('data/raw/player_ids.txt'): _reg={k:int(v) for k,v in (l.rstrip('\n').split('|') for l in open('data/raw/player_ids.txt',encoding='utf-8') if '|' in l)}
+_keys=collections.defaultdict(set)
+for p_,i_ in zip(A.per,A.pid):
+    if not str(i_).startswith('ncdc'): _keys[int(p_)].add(str(i_))
+for p_,i_ in zip(CR.per,CR.cid):
+    if p_==p_ and p_ is not None: _keys[int(p_)].add('c'+str(i_))
+_new={}; _used=set(); _next=max(list(_reg.values())+[max(_keys)])+1
+for p_ in sorted(_keys,key=lambda q:min([_reg.get(k,10**9) for k in _keys[q]]+[10**9])):
+    old=sorted({_reg[k] for k in _keys[p_] if k in _reg}-_used); n_=old[0] if old else (p_ if not _reg else _next)
+    if not old and _reg: _next+=1
+    _new[p_]=n_; _used.add(n_)
+for D_ in(A,CR,CC): D_['per']=[_new.get(int(x),x) if x==x and x is not None else x for x in D_.per]
+for p_,ks in _keys.items():
+    for k in ks: _reg[k]=_new[p_]
+open('data/raw/player_ids.txt','w',encoding='utf-8').write(''.join(f'{k}|{v}\n' for k,v in sorted(_reg.items()))); assert len(set(_new.values()))==len(_new); print('player numbers kept',len(_new))
 CC[CC.off].to_pickle('data/not_committed.pkl'); CC=CC[~CC.off].drop(columns='off').reset_index(drop=True)
 for nme,D in dict(junior=A,college=CS,college_g=CG,roster=CR,commits=CC,teams=T).items(): D.to_pickle(f'data/{nme}.pkl'); D.to_csv(f'data/{nme}.csv',index=False)
