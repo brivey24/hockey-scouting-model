@@ -43,6 +43,16 @@ A coin flip is 50.
 
 **A mistake worth sharing:** an early version looked much better because players' own later results had leaked into training. Taking the leak out erased the gain, so I threw that version away.
 
+## On the record
+
+On December 27, 2026 I saved the real version's projections for 1,361 players, before any of them had college results. The file stays private, but this is its SHA-256 fingerprint:
+
+```
+67d4538a99575283273e7af534120e29f832183c9fe302692a74f69c7a271f8c
+```
+
+The private site checks them against what really happens. If a single number in the file changes, the fingerprint won't match.
+
 ## Run it yourself
 
 You need Python 3.11 or newer.
