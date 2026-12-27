@@ -308,6 +308,49 @@ import base64,glob
 logo_=next((f for x in('logo_clear.png','logo.svg','logo.png','logo.webp','logo.jpg') for f in glob.glob('data/'+x)),None); LOGO=None   # optional: a logo file the user puts in the data folder
 if logo_ and os.path.getsize(logo_)<400000: LOGO='data:image/'+{'svg':'svg+xml','jpg':'jpeg'}.get(logo_[-3:],logo_.rsplit('.',1)[1])+';base64,'+base64.b64encode(open(logo_,'rb').read()).decode()
 elif logo_: print('The logo file is over 400 KB, so it was left out. Save a smaller one.')
-out=dict(logo=LOGO,demo=os.path.exists('data/raw/DEMO'),stops=stops,left=off__,likeq=likeq,bo=_bo,like=like,linf=linfo,am=armyg,ab=aboard,aba=ab_acc,rep=rep_,ppgb=PPGB,cfk=cfk,near=near,nearq=near_q,chem=chem,sc=sched(),conf=CONF_F,asof=open('data/asof.txt',encoding='utf-8').read().strip(),hist=HIST,cpl=cpl,jsn=jsn,yrg=yrg,jd=jd,hands=hands,shoots=shoots,groups=G,sch=[SCH[k] for k in sid],army=si[ARMY],rows=rows,xrows=xrows,grows=grow,comps=comps,ac=ac,al=al,ar=AR,gl=gl,nc=nc,agk=agk,csl=csl,tm=tm,bias=bias,prog=[[r.s,int(r.n),f1(r.e),f1(r.li),f1(r.z)] for r in pv.itertuples()],acc=ACC,cut={**J['CUT'],'G':cutG},sg={**J['SG'],'G':sgG},ppg=J['PPG'],rng=J['RNG'],lgf=J['f'],qz=qz,
+# ---------- this week: who committed or decommitted since the last weekly build
+os.makedirs('data/history/commits',exist_ok=True); snap={f'{SCH[sid[q[0]]] if isinstance(sid,list) else q[0]}|{q[2]}':[q[2],q[3],q[0],q[1],q[11]] for q in csl}
+hc=sorted(os.path.basename(f)[:-5] for f in glob.glob('data/history/commits/*.json')); hc=[d for d in hc if (pd.Timestamp(asof_)-pd.Timestamp(d)).days>=5]; news=dict(since=None,add=[],gone=[],dec=[])
+if hc:
+    was=json.load(open(f'data/history/commits/{hc[-1]}.json')); a_=[v for k,v in snap.items() if k not in was]; g_=[v for k,v in was.items() if k not in snap]
+    # a jump this big means a source changed, not that hundreds of players moved in a week
+    if len(a_)+len(g_)<=90: news.update(since=hc[-1],add=a_,gone=g_)
+    else: print('CHECK: commitment list changed by',len(a_)+len(g_),'since',hc[-1],'so commitment news was left out')
+json.dump(snap,open(f'data/history/commits/{asof_}.json','w'))
+import re
+byn=collections.defaultdict(set)
+for q in rows+grow:
+    if q[4]==2026 and q[10]: byn[q[1].lower()].add(q[0])
+now_={v[0].lower() for v in snap.values()}
+for l in open('data/raw/tracker.txt',encoding='utf-8') if os.path.exists('data/raw/tracker.txt') else []:
+    q=l.rstrip('\n').split('|')
+    if q[0]!='x' or len(q)<7: continue
+    ds=re.findall(r'(\d{1,2})/(\d{1,2})/(\d{2})\b',q[6]); ids=byn.get(q[2].lower(),())
+    if not ds or len(ids)!=1 or q[2].lower() in now_: continue
+    try: d_=pd.Timestamp(2000+int(ds[-1][2]),int(ds[-1][0]),int(ds[-1][1]))
+    except ValueError: continue
+    if 0<=(pd.Timestamp(asof_)-d_).days<=75: news['dec'].append([int(next(iter(ids))),max((n for n in SCH.values() if q[4].startswith(n)),key=len,default=q[4]),d_.strftime('%y%m%d')])
+news['dec'].sort(key=lambda x:x[2],reverse=True); print('news',{k:len(v) if isinstance(v,list) else v for k,v in news.items()})
+
+# ---------- predictions on the record: saved once a season and never changed, so next year shows what was right and wrong
+import hashlib,secrets
+from scipy.stats import norm as _nm
+season=lambda d:d.year+(d.month>=7); t_=pd.Timestamp(asof_); os.makedirs('data/locked',exist_ok=True); lk=sorted(glob.glob('data/locked/*.json'))
+if not any(season(pd.Timestamp(os.path.basename(f)[:-5]))==season(t_) for f in lk) and (t_.month==12 or t_.month<=4):
+    Cz={**J['CUT'],'G':cutG}; Sz={**J['SG'],'G':sgG}; vv=lambda p,li,lp:(1/(1+np.exp(-lp)),1-_nm.cdf((Cz[p]-li)/Sz[p])); LL=[(q,q[2],q[22]+sum(q[20]),q[21]+sum(q[19])) for q in rows]+[(q,'G',q[22],q[21]) for q in grow]
+    ref_={g:np.sort([np.prod(vv(p,li,lp)) for q,p,li,lp in LL if (p=='G')==g and q[4]>=2021 and q[3] in MAIN]) for g in(True,False)}; done_=set(nc); board_={}
+    ok_=[q[0] for q,p,_,_ in LL if p!='G' and q[4]==2026 and q[10] and q[23] is None and q[25] is None and q[0] not in done_ and str(q[0]) in {str(k) for k in aboard} and q[6] is not None and q[6]<21]
+    ab_={str(k):v for k,v in aboard.items()}
+    for i,p_ in enumerate(sorted(set(ok_),key=lambda x:-ab_[str(x)][2])): board_[p_]=i+1
+    L_={}
+    for q,p,li,lp in LL:
+        if q[4]!=2026 or not q[10]: continue
+        a_,b_=vv(p,li,lp); s_=int(max(1,min(99,round(np.searchsorted(ref_[p=='G'],a_*b_,side='right')/len(ref_[p=='G'])*100))))
+        if q[0] not in L_ or q[11]>L_[q[0]][7]: L_[q[0]]=[q[0],q[1],p,s_,round(float(a_),3),round(float(b_),3),board_.get(q[0]),q[11],q[23]]
+    f_=f'data/locked/{asof_}.json'; json.dump(dict(date=asof_,salt=secrets.token_hex(16),cols='id name pos score makes_d1 good_d1_player army_board_rank games committed_to'.split(),players=list(L_.values())),open(f_,'w')); lk.append(f_); print('locked projections for',len(L_),'players')
+lock=None
+if lk:
+    raw_=open(sorted(lk)[-1],'rb').read(); z_=json.loads(raw_); lock=dict(date=z_['date'],sha=hashlib.sha256(raw_).hexdigest(),p=[[q[0],q[3],q[4],q[5],q[6],q[8]] for q in z_['players']])
+out=dict(logo=LOGO,news=news,lock=lock,demo=os.path.exists('data/raw/DEMO'),stops=stops,left=off__,likeq=likeq,bo=_bo,like=like,linf=linfo,am=armyg,ab=aboard,aba=ab_acc,rep=rep_,ppgb=PPGB,cfk=cfk,near=near,nearq=near_q,chem=chem,sc=sched(),conf=CONF_F,asof=open('data/asof.txt',encoding='utf-8').read().strip(),hist=HIST,cpl=cpl,jsn=jsn,yrg=yrg,jd=jd,hands=hands,shoots=shoots,groups=G,sch=[SCH[k] for k in sid],army=si[ARMY],rows=rows,xrows=xrows,grows=grow,comps=comps,ac=ac,al=al,ar=AR,gl=gl,nc=nc,agk=agk,csl=csl,tm=tm,bias=bias,prog=[[r.s,int(r.n),f1(r.e),f1(r.li),f1(r.z)] for r in pv.itertuples()],acc=ACC,cut={**J['CUT'],'G':cutG},sg={**J['SG'],'G':sgG},ppg=J['PPG'],rng=J['RNG'],lgf=J['f'],qz=qz,
  counts=dict(jr=int(len(A)),col=int(len(c)+len(CG)),link=int(CR[CR.cid.isin(c.cid)].per.notna().sum()),comm=int(len(CC))))
 txt=json.dumps(out,separators=(',',':'),default=float); assert 'NaN' not in txt and 'Infinity' not in txt; open('site/data.json','w',encoding='utf-8').write(txt); import os; print(len(rows),len(grow),os.path.getsize('site/data.json'))
